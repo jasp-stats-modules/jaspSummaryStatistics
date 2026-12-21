@@ -1,7 +1,7 @@
 Package: jaspSummaryStatistics
 Type: Package
 Title: Summary Statistics Module for JASP
-Version: 0.96.4
+Version: 0.96.4.1
 Date: 2022-10-05
 Author: JASP Team
 Website: jasp-stats.org
@@ -21,11 +21,14 @@ Imports:
   jaspDescriptives,
   SuppDists,
   bayesplay
+Suggests:
+  jaspTools (>= 0.21.0.9000)
 Remotes:
   AlexanderLyNL/bstats,
   jasp-stats/jaspBase,
   jasp-stats/jaspFrequencies,
   jasp-stats/jaspGraphs,
+  jasp-stats/jaspTools,
   jasp-stats/jaspRegression,
   jasp-stats/jaspTTests,
   jasp-stats/jaspAnova,
